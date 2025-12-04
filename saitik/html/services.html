@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги | Торт Мастер</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+      <header class="header">
+    <div class="container">
+        <div class="header__logo">
+            <a href="index.html">
+                <img src="img/logo.jpg" alt="Crumb & Co">
+            </a>
+        </div>
+        <nav class="header__nav">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="services.html">Категории</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                
+                    <li>
+                        <a href="login.html" class="auth-button">
+                            <i class="fas fa-sign-in-alt"></i> Вход
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="services-page">
+        <div class="container">
+            <h1>Категории</h1>
+            
+            <!-- Фильтры без JavaScript -->
+            <div class="services__categories">
+                <a href="services.html?category=all" class="category-btn">Все</a>
+                <a href="services.html?category=cakes" class="category-btn">Торты</a>
+                <a href="services.html?category=cupcakes" class="category-btn">Капкейки</a>
+                <a href="services.html?category=cookies" class="category-btn">Печенье</a>
+                <a href="services.html?category=desserts" class="category-btn">Десерты</a>
+            </div>
+            
+            <section class="categories">
+                <div class="container">
+                    <div class="categories__grid">
+                    
+                        <!-- Торт Сникерс Макси -->
+                        <div class="product-card">
+                            <img src="img/5.jpg" alt="Торт Сникерс Макси">
+                            <div class="product-card__info">
+                                <h3>Торт Сникерс Макси</h3>
+                                <p>Нежный шифоновый шоколадный бисквит прослоен шоколадным и классическим чиз кремом в сочетании с арахисом и вареным сгущенным молоком.</p>
+                                <div class="product-card__price">от 3000₽</div>
+                                <button class="btn btn--primary add-to-cart" data-id="1" data-name="Торт Сникерс Макси" data-price="3000">В корзину</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Детский торт -->
+                        <div class="product-card">
+                            <img src="img/29.jpg" alt="Детский торт">
+                            <div class="product-card__info">
+                                <h3>Детский торт</h3>
+                                <p>Яркие и веселые торты с любимыми героями вашего ребенка.</p>
+                                <div class="product-card__price">от 2700₽</div>
+                                <button class="btn btn--primary add-to-cart" data-id="2" data-name="Детский торт" data-price="2700">В корзину</button>
+                            </div>
+                        </div>
+                        
+                        <!--Красный бархат -->
+                    <div class="product-card">
+                            <img src="img/3.jpg" alt="Красный бархат">
+                            <div class="product-card__info">
+                        <h3>Красный бархат</h3>
+                        <p>Нежный торт с шоколадными нотами и кремом из маскарпоне.</p>
+                     <div class="product-card__price">от 2900₽</div>
+                                <button class="btn btn--primary add-to-cart" data-id="3" data-name="Красный бархат" data-price="2900">В корзину</button>
+                            </div>
+                        </div>
+                    
+                    <!--Медовик-->
+                     <div class="product-card">
+                            <img src="img/18.jpg" alt="Медовик">
+                            <div class="product-card__info">
+                        <h3>Медовик</h3>
+                        <p>Классический медовый торт со сметанным кремом.</p>
+                    <div class="product-card__price">от 2200₽</div>
+                                <button class="btn btn--primary add-to-cart" data-id="4" data-name="Медовик" data-price="2200">В корзину</button>
+                            </div>
+                        </div>
+                    
+                     <!--Капкейки-->
+                    <div class="product-card">
+                            <img src="img/19.jpg" alt="Капкейки">
+                            <div class="product-card__info">
+                        <h3>Набор капкейков(свежая клубника)</h3>
+                        <p>6 капкейков с разными начинками и украшениями.</p>
+                   <div class="product-card__price">от 1200₽</div>
+                                <button class="btn btn--primary add-to-cart" data-id="5" data-name="Капкейки" data-price="1200">В корзину</button>
+                            </div>
+                        </div>
+                    
+                    <!--Бананы-->                
+                     <div class="product-card">
+                            <img src="img/23.jpg" alt="Бананы">
+                            <div class="product-card__info">
+                        <h3>Бананы в шоколаде</h3>
+                        <p>Сочные бананы, покрытые нежным молочным шоколадом. Классическое сочетание вкусов, любимое многими!</p>
+                     <div class="product-card__price">от 900₽</div>
+                                <button class="btn btn--primary add-to-cart" data-id="6" data-name="Бананы" data-price="900">В корзину</button>
+                            </div>
+                        </div>
+                    
+                    <!--Клубника-->  
+                    <div class="product-card">
+                            <img src="img/25.jpg" alt="Клубника">
+                            <div class="product-card__info">
+                        <h3>Клубника с дубайским шоколадом</h3>
+                        <p>Сочная клубника, нежно утопающая в густом, горьковато-сладком дубаском шоколаде. Идеальное сочетание вкусов!</p>
+                   <div class="product-card__price">от 1700₽</div>
+                                <button class="btn btn--primary add-to-cart" data-id="7" data-name="Клубника" data-price="1700">В корзину</button>
+                            </div>
+                        </div>
+                    
+                    <!--С предсказанием-->  
+                   <div class="product-card">
+                            <img src="img/11.jpg" alt="С предсказанием">
+                            <div class="product-card__info">
+                        <h3>Печенье с предсказанием</h3>
+                        <p>Вкусное и увлекательное печенье с забавными предсказаниями внутри!</p>
+                   <div class="product-card__price">от 1900₽</div>
+                                <button class="btn btn--primary add-to-cart" data-id="8" data-name="С предсказанием" data-price="1900">В корзину</button>
+                            </div>
+                        </div>
+                    
+                    <!--Печенье-->  
+                    <div class="product-card">
+                            <img src="img/tema.jpg" alt="Печенье">
+                            <div class="product-card__info">
+                        <h3>Набор тематического печенья</h3>
+                        <p>Яркий набор тематического печенья для любого праздника!</p>
+                   <div class="product-card__price">от 1500₽</div>
+                                <button class="btn btn--primary add-to-cart" data-id="9" data-name="Печенье" data-price="1500">В корзину</button>
+                            </div>
+                        </div>
+                    
+                    <!--На выписку-->  
+                     <div class="product-card">
+                            <img src="img/10.jpg" alt="Печенье">
+                            <div class="product-card__info">
+                        <h3>Торт на Выписку</h3>
+                        <p>Нежный и милый торт, идеально подходящий для празднования долгожданного появления малыша.<br><b>от 2500₽</b></p>
+                   <div class="product-card__price">от 2500₽</div>
+                                <button class="btn btn--primary add-to-cart" data-id="10" data-name="На выписку" data-price="2500">В корзину</button>
+                            </div>
+                        </div>
+                    
+                    <!--На юбилей-->  
+                     <div class="product-card">
+                            <img src="img/9.jpg" alt="На юбилей">
+                            <div class="product-card__info">
+                        <h3>Торт на Юбилей</h3>
+                        <p>Отразите значимость события в дизайне торта — цифры, цветы, монограмма или другой индивидуальный элемент.</p>
+                   <div class="product-card__price">от 6000₽</div>
+                                <button class="btn btn--primary add-to-cart" data-id="11" data-name="На юбилей" data-price="6000">В корзину</button>
+                            </div>
+                        </div>
+                    
+                    <!--Торт тематический-->  
+                     <div class="product-card">
+                            <img src="img/21.jpg" alt="Торт тематический">
+                            <div class="product-card__info">
+                        <h3> Тематический торт</h3>
+                        <p> Создайте незабываемый праздник с тортом, посвященным любимой тематике.</p>
+                    <div class="product-card__price">от 3500₽</div>
+                                <button class="btn btn--primary add-to-cart" data-id="12" data-name="Торт тематический" data-price="3500">В корзину</button>
+                            </div>
+                        </div>
+                    
+                </div>
+            </div>
+        </section>
+
+            <section class="custom-order">
+                <h2>Индивидуальный заказ</h2>
+                <p>Не нашли то, что искали? Мы можем создать торт или десерт специально для вас по вашему дизайну!</p>
+                <div class="custom-order__steps">
+                    <div class="step">
+                        <div class="step__number">1</div>
+                        <h3>Консультация</h3>
+                        <p>Обсудите ваши идеи с нашим кондитером</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">2</div>
+                        <h3>Дизайн</h3>
+                        <p>Мы создадим эскиз будущего изделия</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">3</div>
+                        <h3>Подтверждение</h3>
+                        <p>Утвердите дизайн и состав десерта</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">4</div>
+                        <h3>Изготовление</h3>
+                        <p>Мы приготовим ваш идеальный десерт</p>
+                    </div>
+                </div>
+        
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__info">
+                <img src="img/logo2.jpg" alt="Торт Мастер" class="footer__logo">
+                <p>Кондитерская в Иркутске. Торты на заказ с 2025 года.</p>
+            </div>
+            <div class="footer__contacts">
+                <h3>Контакты</h3>
+                <p><i class="fas fa-phone"></i> +7 (4212) 123-456</p>
+                <p><i class="fas fa-map-marker-alt"></i> г. Иркутск, ул. Ленина, 123</p>
+            </div>
+            <div class="footer__social">
+                <h3>Мы в соцсетях</h3>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

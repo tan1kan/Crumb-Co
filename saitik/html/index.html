@@ -1,0 +1,223 @@
+<?php
+// Настройки подключения
+$host = 'localhost';
+$dbname = 'crumb_and_co';
+$username = 'ваш_логин';      // ← замените!
+$password = 'ваш_пароль';    // ← замените!
+
+try {
+    $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8", $username, $password);
+    $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+} catch (PDOException $e) {
+    die("Ошибка подключения к БД: " . $e->getMessage());
+}
+
+// Получаем одобренные отзывы
+$stmt = $pdo->prepare("SELECT user_name, review_text, rating, photo, created_at 
+                       FROM reviews 
+                       WHERE is_approved = 1 
+                       ORDER BY created_at DESC 
+                       LIMIT 10"); // максимум 10 отзывов
+$stmt->execute();
+$reviews = $stmt->fetchAll(PDO::FETCH_ASSOC);
+?>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crumb & Co</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+    <div class="container">
+        <div class="header__logo">
+            <a href="index.php">
+                <img src="img/logo.jpg" alt="Crumb & Co">
+            </a>
+        </div>
+        <nav class="header__nav">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="services.html">Категории</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                <li>
+                    </li>
+                    <li>
+                        <a href="login.html" class="auth-button">
+                            <i class="fas fa-sign-in-alt"></i> Вход
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+<!--Фото-->
+    <main>
+        <div class="hero">
+            <div class="container">
+                <h1>Авторские торты на заказ в Иркутске</h1>
+                <p>Создадим торт вашей мечты для любого праздника</p>
+                <a href="services.html" class="btn btn--primary">Выбрать торт</a>
+            </div>
+        </div>
+    </main>
+
+        <section class="categories">
+            <div class="container">
+                <h2>Категории</h2>
+                <div class="categories__grid">
+                    <a href="services.html?category=wedding" class="category-card">
+                        <img src="img/1.jpg" >
+                        <h3>Торты</h3>
+                    </a>
+                    <a href="services.html?category=wedding" class="category-card">
+                        <img src="img/tema.jpg" >
+                        <h3>Печенье</h3>
+                    </a>
+                    <a href="services.html?category=wedding" class="category-card">
+                        <img src="img/desserts.jpg" >
+                        <h3>Десерты</h3>
+                    </a>
+                    <a href="services.html?category=wedding" class="category-card">
+                        <img src="img/cupcakes1.jpg" >
+                        <h3>Капкейки</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <h2 style="text-align:center; margin-bottom:20px;">Почему стоит заказать у нас в кондитерской</h2>
+<div class="cards-container" id="prem">
+  <!-- Карточка 1 -->
+  <div class="card">
+    <div class="card-icon">🍰</div>
+    <h3 class="card-title">Современное оборудование и технологии</h3>
+    <p class="card-text">Мы используем новейшие технологии и оборудование для производства нашей выпечки, что позволяет обеспечивать стабильное качество и уникальный вкус нашей продукции.</p>
+  </div>
+  
+  <!-- Карточка 2 -->
+  <div class="card">
+    <div class="card-icon">🔬</div>
+    <h3 class="card-title">Контроль качества на каждом этапе</h3>
+    <p class="card-text">В нашей кондитерской имеется собственная аттестованная лаборатория, где мы проводим тщательный контроль всех ингредиентов и готовой продукции, гарантируя соответствие самым высоким стандартам.</p>
+  </div>
+  
+  <!-- Карточка 3 -->
+  <div class="card">
+    <div class="card-icon">🚚</div>
+    <h3 class="card-title">Быстрая доставка с помощью современного автопарка</h3>
+    <p class="card-text">Наши курьеры обеспечивают быструю и надежную доставку, чтобы вы могли наслаждаться свежей выпечкой в любое время. Мы готовы доставить ваши заказы даже на самые сложные мероприятия.</p>
+  </div>
+  
+  <!-- Карточка 4 -->
+  <div class="card">
+    <div class="card-icon">📅</div>
+    <h3 class="card-title">Индивидуальный подход и бесплатная консультация</h3>
+    <p class="card-text">Наши специалисты помогут вам выбрать идеальные десерты для вашего мероприятия и предложат индивидуальные решения, учитывая все ваши пожелания.</p>
+  </div>
+  
+  <!-- Карточка 5 -->
+  <div class="card">
+    <div class="card-icon">💳</div>
+    <h3 class="card-title">Удобные способы оплаты</h3>
+    <p class="card-text">Мы предлагаем различные способы оплаты: наличный и безналичный расчет, чтобы сделать процесс заказа максимально комфортным для вас.</p>
+  </div>
+  <!-- Карточка 6 -->
+  <div class="card">
+    <div class="card-icon">🕑</div>
+    <h3 class="card-title">Скорость выполнения заказов</h3>
+    <p class="card-text">Мы гарантируем быструю отгрузку, чтобы вы могли получать свои сладости точно в срок.</p>
+  </div>
+</div>
+        <section class="categories">
+            <div class="container">
+                <h2>Популярные товары</h2>
+                <div class="categories__grid">
+                    <a href="checkout.html?category=wedding" class="category-card">
+                        <img src="img/1.jpg" >
+                        <h3>Торт "Snickers"</h3>
+                    </a>
+                    <a href="checkout.html?category=wedding" class="category-card">
+                        <img src="img/2.jpg" >
+                        <h3>Торт "Raffaello"</h3>
+                    </a>
+                    <a href="checkout.html?category=wedding" class="category-card">
+                        <img src="img/3.jpg" >
+                        <h3>Торт "Красный бархат"</h3>
+                    </a>
+                    <a href="checkout.html?category=wedding" class="category-card">
+                        <img src="img/4.jpg" >
+                        <h3>Напалеон</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+           
+
+
+
+<<!-- Отзывы -->
+    <section class="section reviews" id="reviews-section">
+        <h2 class="section-title">Отзывы наших клиентов</h2>
+        
+        <!-- Отзывы слайдер -->
+        <div class="reviews-container">
+            <div id="reviewSlides">
+                <!-- Отзывы будут добавляться сюда динамически -->
+            </div>
+            <div class="navigation">
+                <button class="slider__btn prev" onclick="changeReview(-1)">❮</button>
+                <button class="slider__btn next" onclick="changeReview(1)">❯</button>
+            </div>
+        </div>
+        
+        <!-- Форма добавления отзыва -->
+        <div class="review-form-container">
+            <h3>Оставьте свой отзыв</h3>
+            <form id="reviewForm" action="add_review.php" method="POST" enctype="multipart/form-data">
+                <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+                <input type="email" id="email" name="email" placeholder="Ваш email" required>
+                <input type="text" id="reviewText" name="reviewText" placeholder="Ваш отзыв" required>
+                <input type="file" id="photo" name="photo" accept="image/*">
+                <div class="rating-input">
+                    <label>Оценка:</label>
+                    <select id="rating" name="rating" required>
+                        <option value="">Выберите рейтинг</option>
+                        <option value="5">5</option>
+                        <option value="4">4</option>
+                        <option value="3">3</option>
+                        <option value="2">2</option>
+                        <option value="1">1</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn--primary">Добавить отзыв</button>
+            </form>
+        </div>
+    </section>
+<!---->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__info">
+                <img src="img/logo2.jpg" alt="Торт Мастер" class="footer__logo">
+                <p>Кондитерская в Иркутске. Торты на заказ с 2025 года.</p>
+            </div>
+            <div class="footer__contacts">
+                <h3>Контакты</h3>
+                <p><i class="fas fa-phone"></i> +7 (4212) 123-456</p>
+                <p><i class="fas fa-map-marker-alt"></i> г. Иркутск, ул. Ленина, 123</p>
+            </div>
+            <div class="footer__social">
+                <h3>Мы в соцсетях</h3>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

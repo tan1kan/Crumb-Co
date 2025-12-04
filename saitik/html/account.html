@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет - Crumb & Co</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__logo">
+                <a href="index.html">
+                    <img src="img/logo.jpg" alt="Crumb & Co">
+                </a>
+            </div>
+            <nav class="header__nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="services.html">Категории</a></li>
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                    <li>
+                        <a href="login.html" class="auth-button">
+                            <i class="fas fa-sign-in-alt"></i> Вход
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="account-page">
+        <div class="container">
+            <div class="account-content">
+                <div class="account-profile">
+                    <img src="img/account.jpg" alt="Фото профиля" class="account-profile__img">
+                    <h2 class="account-profile__name">Святослав Рогожан</h2>
+                    <p class="account-profile__email">svyat.rogozan@example.com</p>
+                    
+                    <div class="account-profile__info">
+                        <div class="account-info__item">
+                            <span class="account-info__label">Телефон:</span>
+                            <span class="account-info__value">+7 (999) 123-45-67</span>
+                        </div>
+                        <div class="account-info__item">
+                            <span class="account-info__label">Дата рождения:</span>
+                            <span class="account-info__value">01.06.1998</span>
+                        </div>
+                        <div class="account-info__item">
+                            <span class="account-info__label">Город:</span>
+                            <span class="account-info__value">Иркутск</span>
+                        </div>
+                        <div class="account-info__item">
+                            <span class="account-info__label">Дата регистрации:</span>
+                            <span class="account-info__value">28.10.2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="account-orders">
+                    <h2 class="section-title">Мои заказы</h2>
+                    
+                    <div class="orders-list">
+                        <div class="order-card">
+                            <div class="order-card__header">
+                                <span class="order-card__id">Заказ #24578</span>
+                                <span class="order-card__date">15.10.2023</span>
+                            </div>
+                            <span class="order-status status-completed">Выполнен</span>
+                            <div class="order-card__details">
+                                <div class="order-item">
+                                    <img src="https://via.placeholder.com/50" alt="Товар" class="order-item__img">
+                                    <span class="order-item__name">Торт "Snickers"</span>
+                                </div>
+                                <div class="order-item">
+                                    <img src="https://via.placeholder.com/50" alt="Товар" class="order-item__img">
+                                    <span class="order-item__name">Капкейки "Карамель"</span>
+                                </div>
+                            </div>
+                            
+                            <div class="order-card__total">3 490 ₽</div>
+                        </div>
+                        
+                        <div class="order-card">
+                            <div class="order-card__header">
+                                <span class="order-card__id">Заказ #23891</span>
+                                <span class="order-card__date">02.10.2023</span>
+                            </div>
+                            <span class="order-status status-processing">В обработке</span>
+                            
+                            <div class="order-card__details">
+                                <div class="order-item">
+                                    <img src="https://via.placeholder.com/50" alt="Товар" class="order-item__img">
+                                    <span class="order-item__name">Торт "Raffaello"</span>
+                                </div>
+                                <div class="order-item">
+                                    <img src="https://via.placeholder.com/50" alt="Товар" class="order-item__img">
+                                    <span class="order-item__name">Печенье ассорти</span>
+                                </div>
+                                <div class="order-item">
+                                    <img src="https://via.placeholder.com/50" alt="Товар" class="order-item__img">
+                                    <span class="order-item__name">Десерт "Тирамису"</span>
+                                </div>
+                            </div>
+                            
+                            <div class="order-card__total">5 750 ₽</div>
+                        </div>
+                        
+                        <div class="order-card">
+                            <div class="order-card__header">
+                                <span class="order-card__id">Заказ #22145</span>
+                                <span class="order-card__date">18.09.2023</span>
+                            </div>
+                            <span class="order-status status-completed">Выполнен</span>
+                            
+                            <div class="order-card__details">
+                                <div class="order-item">
+                                    <img src="https://via.placeholder.com/50" alt="Товар" class="order-item__img">
+                                    <span class="order-item__name">Торт "Красный бархат"</span>
+                                </div>
+                                <div class="order-item">
+                                    <img src="https://via.placeholder.com/50" alt="Товар" class="order-item__img">
+                                    <span class="order-item__name">Капкейки "Шоколадные"</span>
+                                </div>
+                            </div>
+                            
+                            <div class="order-card__total">4 320 ₽</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__info">
+                <img src="img/logo2.jpg" alt="Crumb & Co" class="footer__logo">
+                <p>Кондитерская в Иркутске. Торты на заказ с 2025 года.</p>
+            </div>
+            <div class="footer__contacts">
+                <h3>Контакты</h3>
+                <p><i class="fas fa-phone"></i> +7 (4212) 123-456</p>
+                <p><i class="fas fa-map-marker-alt"></i> г. Иркутск, ул. Ленина, 123</p>
+            </div>
+            <div class="footer__social">
+                <h3>Мы в соцсетях</h3>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
